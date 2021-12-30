@@ -1,5 +1,3 @@
-# Lambda Expressions and Functional Programming with Java
-
 ## Imperative Style vs Functional Style
 
 When we write a software, we usually use the so-called **imperative** style.
